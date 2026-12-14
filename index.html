@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món quà gửi tặng đến Anh Tài — Sáu Trang Lộc Tri Ân</title>
+  <meta name="description" content="Món quà gửi tặng đến Anh Tài (Tài Huynh) — Ấn phẩm tri ân 6 Trang Lộc cùng giai điệu hào hùng Hát mãi khúc quân hành của nhạc sĩ Diệp Minh Tuyền." />
+
+  <!-- Google Fonts hỗ trợ đầy đủ dấu tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Thanh điều hướng 6 Trang Lộc -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#trang-loc-1" class="brand-mark" aria-label="Về Trang Lộc I">
+        <span class="brand-seal">AT</span>
+        <span class="brand-title">Tri Ân Anh Tài</span>
+      </a>
+
+      <nav aria-label="Điều hướng 6 Trang Lộc">
+        <ul class="nav-chapters">
+          <li><a href="#trang-loc-1" class="is-active">I. Khai Lộc</a></li>
+          <li><a href="#trang-loc-2">II. Phong Thái</a></li>
+          <li><a href="#trang-loc-3">III. Bản Lĩnh</a></li>
+          <li><a href="#trang-loc-4">IV. Tâm Huyết</a></li>
+          <li><a href="#trang-loc-5">V. Kỷ Niệm</a></li>
+          <li><a href="#trang-loc-6">VI. Tri Ân</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-btn" id="fontToggleBtn" title="Phóng to hoặc thu gọn cỡ chữ đọc">
+          <span aria-hidden="true">A+</span> <span class="tool-btn-text-hide-sm">Chữ lớn</span>
+        </button>
+        <button type="button" class="tool-btn tool-btn--music" id="headerMusicBtn" aria-label="Phát hoặc tạm dừng nhạc nền">
+          <span id="headerMusicIcon" aria-hidden="true">♪</span>
+          <span id="headerMusicLabel">Nhạc</span>
+        </button>
+      </div>
+    </div>
+    <div class="progress-bar" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Thông báo nổi khi kích hoạt nhạc nền -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite">
+    Đang phát: Hát mãi khúc quân hành — Nhạc sĩ Diệp Minh Tuyền
+  </div>
+
+  <main>
+
+    <!-- ====================================================================
+         TRANG LỘC I: KHAI MỞ & CHÀO ĐÓN (CÂN BẰNG ĐỐI XỨNG · QUY TẮC 1/3)
+         ==================================================================== -->
+    <section class="hero-section chapter" id="trang-loc-1" aria-labelledby="hero-title">
+      <div class="hero-frame-ornament" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-inner reveal">
+          <!-- Giao điểm vàng 1/3 trên: Chân dung nụ cười ấm áp của Anh Tài -->
+          <div class="hero-portrait-wrap">
+            <div class="hero-portrait-ring" aria-hidden="true"></div>
+            <img
+              src="assets/images/avatar.jpg"
+              alt="Chân dung Anh Tài (Tài Huynh) với nụ cười ấm áp bên dàn bình nước tinh khiết TATRIWA"
+              class="hero-portrait"
+            />
+          </div>
+
+          <!-- Tầng trung tâm: Nhãn danh mục · Tiêu đề nghệ thuật · Lời đề tặng -->
+          <span class="kicker kicker--center">Trang Lộc I · Khai Mở Tấm Lòng</span>
+          <h1 class="display-h1" id="hero-title">Trân Trọng Kính Tặng<br />Anh Tài</h1>
+
+          <div class="hero-dedication-badge">Món quà gửi tặng đến Anh Tài</div>
+
+          <p class="hero-subtitle">
+            Xin gửi tới <strong>Anh Tài (Tài Huynh)</strong> sáu trang lộc nhỏ gói trọn lòng trân quý —
+            tôn vinh nét điềm đạm, bản lĩnh vững tay lái và tấm lòng luôn <em>tin, quý, trọng</em> từng người đồng hành,
+            hòa trong âm hưởng hào hùng bất diệt của khúc ca <strong>“Hát mãi khúc quân hành”</strong>.
+          </p>
+
+          <!-- Giao điểm vàng 1/3 dưới: Nút mở quà & thưởng nhạc -->
+          <div class="btn-group btn-group--center">
+            <button type="button" class="btn btn-gold" id="openGiftBtn">
+              <span aria-hidden="true">▶</span> Mở Quà &amp; Nghe Khúc Quân Hành
+            </button>
+            <a href="#trang-loc-2" class="btn btn-outline">
+              Khám Phá 6 Trang Lộc ↓
+            </a>
+          </div>
+
+          <div class="hero-music-note">
+            <span class="dot-crimson" aria-hidden="true"></span>
+            <span>Nhạc nền: <strong>Hát mãi khúc quân hành</strong> — Sáng tác: Nhạc sĩ Diệp Minh Tuyền</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TRANG LỘC II: CHÂN DUNG & PHONG THÁI (BẤT ĐỐI XỨNG: ẢNH TRÁI 38.2% · CHỮ PHẢI 61.8%)
+         ==================================================================== -->
+    <section class="chapter chapter--ivory" id="trang-loc-2" aria-labelledby="chapter-2-title">
+      <div class="container">
+        <div class="golden-split">
+          <!-- Khối ảnh tỷ lệ vàng 38.2% bên Trái -->
+          <figure class="editorial-figure split-media reveal">
+            <div class="frame-gold">
+              <div
+                class="frame-media frame-media--portrait ratio-golden-portrait"
+                data-lightbox="assets/images/moment-01.jpg"
+                data-caption="Anh Tài (Tài Huynh) — Nét điềm đạm, cương nghị cùng triết lý sống Tin · Quý · Trọng."
+              >
+                <img
+                  src="assets/images/moment-01.jpg"
+                  alt="Chân dung phong độ và điềm đạm của Anh Tài"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              <span class="fig-num">01.</span>
+              <span>Chân dung Anh Tài — Phong thái chững chạc, trầm tĩnh và sâu sắc nghĩa tình.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Khối nội dung tỷ lệ vàng 61.8% bên Phải -->
+          <div class="split-content reveal">
+            <span class="kicker">Trang Lộc II · Phong Thái Người Anh</span>
+            <h2 class="section-h2" id="chapter-2-title">Đức Độ Từ Tâm,<br />Trọng Chữ Nghĩa Tình</h2>
+
+            <p class="body-copy">
+              Giữa nhịp sống hối hả mỗi ngày, điều khiến hơn <strong>2.000 người bạn</strong> và anh em đối tác luôn nhớ đến
+              <strong>Anh Tài (Tài Huynh)</strong> không phải là những lời nói hoa mỹ, mà chính là sự chân chất, điềm tĩnh và
+              tấm lòng biết trân trọng từng con người đã cùng mình chung vai gánh vác công việc.
+            </p>
+
+            <blockquote class="pull-quote">
+              <p>
+                “Nhân viên là tài sản, việc làm là của dự — vì thế phải tin, phải quý, phải trọng.
+                Cho nên luôn phải cảm ơn những ai đã hợp tác cùng mình.”
+              </p>
+              <cite>— Tâm sự mộc mạc &amp; sâu sắc của Anh Tài</cite>
+            </blockquote>
+
+            <p class="body-copy">
+              Chỉ vài dòng ngắn ngủi anh từng trải lòng nhưng sáng ngời nhân cách của một người dẫn dắt có tâm:
+              coi đồng đội là vốn quý nhất, lấy chữ <strong>Tin</strong> làm nền tảng, lấy chữ <strong>Quý</strong> làm sợi dây gắn kết
+              và lấy chữ <strong>Trọng</strong> để giữ bền lâu mọi mối duyên lành trong công việc cũng như cuộc sống.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TRANG LỘC III: BẢN LĨNH NGƯỜI CẦM LÁI & KHÚC QUÂN HÀNH (CHỮ TRÁI 61.8% · ẢNH PHẢI 38.2%)
+         ==================================================================== -->
+    <section class="chapter" id="trang-loc-3" aria-labelledby="chapter-3-title">
+      <div class="container">
+        <div class="golden-split golden-split--reverse">
+          <!-- Khối nội dung tỷ lệ vàng 61.8% bên Trái -->
+          <div class="split-content reveal">
+            <span class="kicker">Trang Lộc III · Bản Lĩnh Vững Tay Lái</span>
+            <h2 class="section-h2" id="chapter-3-title">Khí Chất Thuyền Trưởng &amp;<br />Hào Khí Khúc Quân Hành</h2>
+
+            <p class="body-copy">
+              Bức ảnh kỷ niệm Anh Tài đội chiếc mũ kê-pi trắng, ngồi vững chãi nơi buồng lái tàu với ánh nhìn điềm tĩnh
+              hướng thẳng về phía trước luôn gợi lên hình ảnh đẹp của một <strong>“người cầm lái”</strong> bản lĩnh —
+              vừa nghiêm nghị khi gánh vác trọng trách, lại vừa rất đỗi hóm hỉnh, hiền hòa và an nhiên bên bạn bè bằng câu nói vui:
+              <em>“Cảm ơn đại ca, em làm diễn viên thử thôi… A di đà phật.”</em>
+            </p>
+
+            <p class="body-copy">
+              Cũng chính tinh thần kiên định, lạc quan và không ngại gian nan ấy hòa điệu tuyệt vời cùng ca khúc bất hủ
+              <strong>“Hát mãi khúc quân hành”</strong> của nhạc sĩ <strong>Diệp Minh Tuyền</strong> — giai điệu nhắc nhớ
+              ý chí vững vàng tiến bước, giữ trọn niềm tin son sắt qua mọi chặng đường thử thách.
+            </p>
+
+            <!-- Khối thưởng thức ca khúc Hát mãi khúc quân hành -->
+            <div class="march-anthem-card">
+              <div class="march-anthem-head">
+                <div>
+                  <h3 class="march-anthem-title">Hát Mãi Khúc Quân Hành</h3>
+                  <div class="march-anthem-author">Sáng tác: Nhạc sĩ Diệp Minh Tuyền</div>
+                </div>
+                <button type="button" class="btn btn-gold" id="chapterMusicBtn" style="padding: 10px 20px; font-size: 0.88rem;">
+                  <span aria-hidden="true">♪</span> <span id="chapterMusicBtnText">Phát Ca Khúc</span>
+                </button>
+              </div>
+              <p class="march-lyrics">
+                “Đời mình là một khúc quân hành, đời mình là bài ca chiến sĩ.<br />
+                Ta ca vang triền miên qua tháng ngày,<br />
+                lượn bay trên núi đồi biên cương đến nơi đảo xa…”
+              </p>
+            </div>
+          </div>
+
+          <!-- Khối ảnh tỷ lệ vàng 38.2% bên Phải -->
+          <figure class="editorial-figure split-media reveal">
+            <div class="frame-gold">
+              <div
+                class="frame-media frame-media--captain ratio-golden-v"
+                data-lightbox="assets/images/cover.jpg"
+                data-caption="Khoảnh khắc đáng nhớ của Anh Tài nơi buồng lái — Vững tay chèo, ánh mắt hướng về chân trời rộng mở."
+              >
+                <img
+                  src="assets/images/cover.jpg"
+                  alt="Anh Tài đội mũ thuyền trưởng ngồi trong buồng lái tàu đầy phong độ"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              <span class="fig-num">02.</span>
+              <span>Vững tay lái giữa hành trình — Bản lĩnh vững vàng kết hợp nét hóm hỉnh, thiện tâm.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TRANG LỘC IV: DẤU ẤN SỰ NGHIỆP & TÂM HUYẾT TATRIWA (ẢNH TRÁI 38.2% · CHỮ PHẢI 61.8%)
+         ==================================================================== -->
+    <section class="chapter chapter--ivory" id="trang-loc-4" aria-labelledby="chapter-4-title">
+      <div class="container">
+        <div class="golden-split">
+          <!-- Khối ảnh tỷ lệ vàng 38.2% bên Trái -->
+          <figure class="editorial-figure split-media reveal">
+            <div class="frame-gold">
+              <div
+                class="frame-media ratio-golden-h"
+                data-lightbox="assets/images/moment-03.jpg"
+                data-caption="Nguồn nước tinh khiết — Biểu trưng cho sự trong lành, bền bỉ và tâm huyết chăm sóc sức khỏe của TATRIWA."
+              >
+                <img
+                  src="assets/images/moment-03.jpg"
+                  alt="Tác phẩm nghệ thuật những giọt nước tinh khiết long lanh trên lá sen dưới ánh nắng sớm"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              <span class="fig-num">03.</span>
+              <span>Biểu trưng giọt nước tinh khiết — Gửi gắm tâm huyết chăm sóc sức khỏe mỗi ngày.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Khối nội dung tỷ lệ vàng 61.8% bên Phải -->
+          <div class="split-content reveal">
+            <span class="kicker">Trang Lộc IV · Dấu Ấn Tận Tâm</span>
+            <h2 class="section-h2" id="chapter-4-title">Hành Trình TATRIWA &amp;<br />Tâm Huyết Phục Vụ Mỗi Ngày</h2>
+
+            <p class="body-copy">
+              Gắn bó với thương hiệu nước uống đóng chai <strong>TATRIWA</strong> tại vùng đất
+              <strong>Xuân Thới Thượng, Hóc Môn</strong>, Anh Tài luôn dành trọn tâm huyết để mang đến từng chai nước
+              <strong>250ml tinh khiết, tiện lợi</strong> cùng dịch vụ giao hàng nhanh chóng tận nơi —
+              đồng hành lặng lẽ nhưng thiết thực cùng biết bao gia đình, văn phòng và những sự kiện quan trọng.
+            </p>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <div class="pillar-num">I</div>
+                <h3 class="pillar-title">Tinh Khiết Chuẩn Mực</h3>
+                <p class="pillar-desc">Nước uống đóng chai chất lượng cao, dung tích 250ml tiện lợi cho mọi nhu cầu hằng ngày.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-num">II</div>
+                <h3 class="pillar-title">Nhanh Chóng Tận Nơi</h3>
+                <p class="pillar-desc">Nguồn hàng dồi dào, giao hàng kịp thời để công việc và sự kiện luôn thông suốt.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-num">III</div>
+                <h3 class="pillar-title">Chữ Tín Bền Lâu</h3>
+                <p class="pillar-desc">Phụng sự bằng sự chân thành — chăm sóc sức khỏe và niềm tin của từng khách hàng.</p>
+              </article>
+            </div>
+
+            <div class="tatriwa-meta">
+              <div><strong>Địa chỉ dấu ấn:</strong> 60/1, Ấp 3, Xã Xuân Thới Thượng, Hóc Môn, TP. Hồ Chí Minh</div>
+              <div><strong>Liên hệ TATRIWA:</strong> (028) 3712 9183 · (028) 6254 0788 &nbsp;|&nbsp; <strong>Zalo:</strong> 0989.508.907 – 0969.508.907</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TRANG LỘC V: PHÒNG TRƯNG BÀY KỶ NIỆM (LƯỚI 12 CỘT BẤT ĐỐI XỨNG NGHỆ THUẬT)
+         ==================================================================== -->
+    <section class="chapter" id="trang-loc-5" aria-labelledby="chapter-5-title">
+      <div class="container">
+        <div class="gallery-intro-row reveal">
+          <div>
+            <span class="kicker">Trang Lộc V · Lưu Giữ Khoảnh Khắc</span>
+            <h2 class="section-h2" id="chapter-5-title" style="margin-bottom: 0;">Những Khung Hình Rạng Rỡ<br />&amp; Biểu Tượng Tri Ân</h2>
+          </div>
+          <p class="body-copy" style="margin-bottom: 6px;">
+            Chạm vào từng khung hình để phóng lớn trọn vẹn vẻ đẹp kỷ niệm — từ nụ cười hiền hậu đời thường của Anh Tài
+            đến những sắc màu nghệ thuật tôn vinh hào khí, nguồn nước tinh khiết và chiếc la bàn vững chãi của người cầm lái.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Hàng 1: 7 cột + 5 cột (tỷ lệ vàng bất đối xứng) -->
+          <figure
+            class="gallery-card gallery-card--span7 reveal"
+            data-lightbox="assets/images/moment-02.jpg"
+            data-caption="Bình minh Khúc Quân Hành — Ánh dương và ngôi sao vàng rạng rỡ trên non sông xanh thẳm."
+          >
+            <div class="gallery-thumb gallery-thumb--wide">
+              <img src="assets/images/moment-02.jpg" alt="Tranh màu nước bình minh vàng với ngôi sao trên dãy núi xanh" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <div class="gallery-tag">Biểu Tượng I · Hào Khí</div>
+              <h3 class="gallery-title">Bình Minh Khúc Quân Hành</h3>
+              <p class="gallery-note">Tia nắng sớm bừng sáng trên dãy núi xanh rêu — gợi tinh thần lạc quan, kiên trung qua năm tháng.</p>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-card gallery-card--span5 reveal"
+            data-lightbox="assets/images/avatar.jpg"
+            data-caption="Nụ cười thân thiện, chân thành của Anh Tài bên dàn bình nước tinh khiết TATRIWA."
+          >
+            <div class="gallery-thumb gallery-thumb--tall">
+              <img src="assets/images/avatar.jpg" alt="Nụ cười rạng rỡ của Anh Tài bên các bình nước TATRIWA" style="object-position: center 22%;" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <div class="gallery-tag">Khoảnh Khắc Thật · Đời Thường</div>
+              <h3 class="gallery-title">Nụ Cười Ấm Áp Tại Xưởng</h3>
+              <p class="gallery-note">Giản dị, gần gũi và luôn rạng rỡ năng lượng tích cực giữa công việc hằng ngày.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Hàng 2: 5 cột + 7 cột (đảo nhịp Trái – Phải) -->
+          <figure
+            class="gallery-card gallery-card--span5 reveal"
+            data-lightbox="assets/images/moment-01.jpg"
+            data-caption="Chân dung Anh Tài — Điềm đạm, cương nghị và giàu lòng trân quý đối tác, anh em."
+          >
+            <div class="gallery-thumb gallery-thumb--tall">
+              <img src="assets/images/moment-01.jpg" alt="Chân dung điềm đạm sắc nét của Anh Tài" style="object-position: center 20%;" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <div class="gallery-tag">Khoảnh Khắc Thật · Dấu Ấn</div>
+              <h3 class="gallery-title">Ánh Nhìn Điềm Đạm</h3>
+              <p class="gallery-note">Nơi khởi nguồn câu nói tâm huyết: “Phải tin, phải quý, phải trọng những ai hợp tác cùng mình.”</p>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-card gallery-card--span7 reveal"
+            data-lightbox="assets/images/moment-04.jpg"
+            data-caption="La bàn đồng cổ &amp; Dải lụa xanh — Biểu trưng cho bản lĩnh định hướng vững vàng và nghĩa tình son sắt."
+          >
+            <div class="gallery-thumb gallery-thumb--wide">
+              <img src="assets/images/moment-04.jpg" alt="Tranh màu nước la bàn đồng cổ, giấy mỹ thuật kem và dải lụa xanh" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <div class="gallery-tag">Biểu Tượng II · Định Hướng</div>
+              <h3 class="gallery-title">Chiếc La Bàn Vững Chãi</h3>
+              <p class="gallery-note">Biểu tượng cho sự sáng suốt, bền bỉ cầm lái và tấm lòng biết ơn sâu sắc gửi đến những người đồng hành.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Hàng 3: 6 cột + 6 cột cân đối khép lại phòng tranh -->
+          <figure
+            class="gallery-card gallery-card--span6 reveal"
+            data-lightbox="assets/images/cover.jpg"
+            data-caption="Anh Tài trong khoảnh khắc cầm lái đầy khí chất — Vững vàng mà vẫn đầy dí dỏm, lạc quan."
+          >
+            <div class="gallery-thumb gallery-thumb--wide">
+              <img src="assets/images/cover.jpg" alt="Anh Tài đội mũ thuyền trưởng ngồi trong buồng lái" style="object-position: center 9%;" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <div class="gallery-tag">Khoảnh Khắc Thật · Khí Chất</div>
+              <h3 class="gallery-title">Người Cầm Lái Kiên Định</h3>
+              <p class="gallery-note">Một trong những khoảnh khắc hào sảng và đáng mến nhất mà bạn bè luôn nhắc nhớ.</p>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-card gallery-card--span6 reveal"
+            data-lightbox="assets/images/moment-03.jpg"
+            data-caption="Sương sớm trên lá sen — Lời chúc vạn sự cát tường, tâm an trí sáng."
+          >
+            <div class="gallery-thumb gallery-thumb--wide">
+              <img src="assets/images/moment-03.jpg" alt="Giọt nước trong veo trên lá sen dưới ánh nắng mai" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <div class="gallery-tag">Biểu Tượng III · Cát Tường</div>
+              <h3 class="gallery-title">Vạn Sự Cát Tường</h3>
+              <p class="gallery-note">Gợi nhớ lời chúc chân thành anh từng gửi bạn bè: “Chúc sức khỏe, ước muốn vạn sự cát tường.”</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TRANG LỘC VI: LỜI CHÚC TRI ÂN & KẾT NỐI (CÂN BẰNG ĐỐI XỨNG TRANG TRỌNG)
+         ==================================================================== -->
+    <section class="chapter chapter--heritage" id="trang-loc-6" aria-labelledby="chapter-6-title">
+      <div class="container">
+        <div class="tribute-center reveal">
+          <span class="kicker kicker--center">Trang Lộc VI · Trọn Vẹn Nghĩa Tình</span>
+          <h2 class="section-h2" id="chapter-6-title">Lời Chúc Vạn Sự Cát Tường<br />Gửi Đến Anh Tài</h2>
+
+          <div class="tribute-letter">
+            <p>
+              Kính chúc <strong>Anh Tài</strong> luôn dồi dào sức khỏe, tinh thần mãi vững vàng, lạc quan
+              và giữ trọn ngọn lửa hào hùng như giai điệu <em>“Hát mãi khúc quân hành”</em> vang vọng theo năm tháng.
+            </p>
+            <p>
+              Chúc sự nghiệp và thương hiệu <strong>TATRIWA</strong> ngày càng phát triển hưng thịnh,
+              luôn có những cộng sự đồng lòng, khách hàng tin yêu và mỗi ngày trôi qua đều đầy ắp
+              bình an, niềm vui cùng <strong>vạn sự cát tường</strong> bên gia đình và những người thân quý.
+            </p>
+            <div class="tribute-signature">Món quà gửi tặng đến Anh Tài</div>
+          </div>
+
+          <!-- Nút kết nối Facebook đặt đúng trọng tâm đối xứng & giao điểm vàng 1/3 dưới -->
+          <div class="btn-group btn-group--center">
+            <a
+              href="https://www.facebook.com/tai.huynh.458804"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold"
+            >
+              Kết Nối Facebook Anh Tài (Tài Huynh) ↗
+            </a>
+            <a href="#trang-loc-1" class="btn btn-outline">
+              Trở Về Trang Lộc I ↑
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CHÂN TRANG WEB ĐỐI XỨNG TRANG TRỌNG -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-emblem" aria-hidden="true">★</div>
+      <p class="footer-message">Món quà gửi tặng đến Anh Tài</p>
+      <p class="footer-sub">
+        Âm hưởng chủ đạo: “Hát mãi khúc quân hành” — Sáng tác: Nhạc sĩ Diệp Minh Tuyền
+      </p>
+      <div class="footer-links">
+        <a href="https://www.facebook.com/tai.huynh.458804" target="_blank" rel="noopener noreferrer">Trang Facebook Anh Tài</a>
+        <span aria-hidden="true">·</span>
+        <a href="#trang-loc-1">Khai Lộc</a>
+        <span aria-hidden="true">·</span>
+        <a href="#trang-loc-5">Kỷ Niệm</a>
+        <span aria-hidden="true">·</span>
+        <a href="#trang-loc-6">Lời Chúc Tri Ân</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TRÌNH PHÁT NHẠC NỔI GÓC DƯỚI PHẢI -->
+  <aside class="audio-dock" id="audioDock" aria-label="Trình phát nhạc nền Hát mãi khúc quân hành">
+    <button type="button" class="audio-toggle" id="dockPlayBtn" aria-label="Phát hoặc tạm dừng nhạc">
+      <span id="dockPlayIcon" aria-hidden="true">▶</span>
+    </button>
+    <div class="audio-info">
+      <div class="audio-title">Hát mãi khúc quân hành</div>
+      <div class="audio-meta">
+        <span>Diệp Minh Tuyền</span>
+        <span id="audioTime">00:00 / 03:21</span>
+      </div>
+      <div class="audio-progress" id="audioProgressBar" role="slider" aria-label="Tiến độ bài hát" tabindex="0">
+        <div class="audio-progress-fill" id="audioProgressFill"></div>
+      </div>
+    </div>
+    <div class="audio-waves" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <audio id="bgAudio" preload="metadata" loop>
+      <source src="assets/audio/hat-mai-khuc-quan-hanh.mp3" type="audio/mpeg" />
+    </audio>
+  </aside>
+
+  <!-- LIGHTBOX PHÓNG TO KỶ NIỆM -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Đóng khung xem ảnh">&times;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
